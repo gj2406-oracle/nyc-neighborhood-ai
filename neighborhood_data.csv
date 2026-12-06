@@ -1,0 +1,21 @@
+zip_code,category,neighborhood,complaint_count,total_complaints,percentage
+11101,Noise,Long Island City (Queens),467,3593,13.0
+11101,Sanitation,Long Island City (Queens),155,3593,4.31
+11101,Street Conditions,Long Island City (Queens),1961,3593,54.58
+11101,Other,Long Island City (Queens),1010,3593,28.11
+10021,Noise,Upper East Side (Manhattan),198,1087,18.22
+10021,Sanitation,Upper East Side (Manhattan),93,1087,8.56
+10021,Street Conditions,Upper East Side (Manhattan),280,1087,25.76
+10021,Other,Upper East Side (Manhattan),516,1087,47.47
+11211,Noise,Williamsburg (Brooklyn),795,2687,29.59
+11211,Sanitation,Williamsburg (Brooklyn),220,2687,8.19
+11211,Street Conditions,Williamsburg (Brooklyn),546,2687,20.32
+11211,Other,Williamsburg (Brooklyn),1126,2687,41.91
+10451,Noise,South Bronx (Bronx),644,2658,24.23
+10451,Sanitation,South Bronx (Bronx),250,2658,9.41
+10451,Street Conditions,South Bronx (Bronx),282,2658,10.61
+10451,Other,South Bronx (Bronx),1482,2658,55.76
+10301,Noise,St. George (Staten Island),245,1252,19.57
+10301,Sanitation,St. George (Staten Island),126,1252,10.06
+10301,Street Conditions,St. George (Staten Island),228,1252,18.21
+10301,Other,St. George (Staten Island),653,1252,52.16
