@@ -174,3 +174,70 @@ Columbia University
 
 Fall 2026
 
+## Interactive Dashboard
+
+The project includes an interactive Streamlit dashboard that allows users to compare five NYC neighborhoods using NYC 311 complaint data.
+
+Users can:
+
+- Select two neighborhoods for comparison.
+- View total complaint counts.
+- Compare complaint category percentages.
+- Explore detailed complaint data.
+- Generate AI-powered neighborhood analysis.
+
+## Run with Docker
+
+### Prerequisites
+
+- Docker Desktop
+- A valid Gemini API key
+
+### Setup
+
+Clone the repository:
+
+```bash
+git clone https://github.com/gj2406-oracle/nyc-neighborhood-ai.git
+cd nyc-neighborhood-ai
+```
+
+Create an environment file:
+
+```bash
+cp .env.example .env
+```
+
+Add your Gemini API key to the `.env` file.
+
+Build and start the application:
+
+```bash
+docker compose up --build -d
+```
+
+### Access the Application
+
+- Streamlit Dashboard: http://localhost:8501
+- FastAPI Documentation: http://localhost:8000/docs
+
+### Stop the Application
+
+```bash
+docker compose down
+```
+
+## System Architecture
+
+The application consists of four main components:
+
+1. Data processing using Pandas.
+2. Backend API using FastAPI.
+3. AI-generated analysis using Gemini.
+4. Interactive frontend using Streamlit and Plotly.
+
+Docker Compose manages the frontend and backend services, allowing the entire application to run in a consistent environment.
+
+## Docker Testing
+
+The frontend and backend were successfully launched using Docker Compose. The dashboard displayed complaint statistics and charts, and the Gemini API successfully generated structured neighborhood analysis inside the Docker environment.
